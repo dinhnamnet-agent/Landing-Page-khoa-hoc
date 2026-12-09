@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "name": "landing-page-ui-ux-agent-nam-nguyen",
+  "displayName": "Landing-Page-khoa-hoc",
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "id": "Landing-Page-khoa-hoc",
+      "path": "./Landing-Page-khoa-hoc",
+      "skills": [
+        "../../.claude/skills/Landing-Page-khoa-hoc"
+      ],
+      "compatibleAgents": [
+        "antigravity",
+        "claude-code",
+        "cursor",
+        "codex",
+        "windsurf",
+        "chatgpt"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "landing-page-khoa-hoc",
+  "version": "1.0.0",
+  "description": "Skill chuyên thiết kế Landing Page khóa học từ 1 Link tài liệu (Vanta.js Fog, 3 CTA, Flaticon, GSAP 3.15, VI/EN/ZH, SEO+WebP & Vercel Mini CRM)",
+  "license": "MIT",
+  "bin": {
+    "nam-nguyen-uiux": "./cli/index.js"
+  },
+  "scripts": {
+    "verify": "python scripts/verify_repo.py",
+    "install:antigravity": "node cli/index.js --ai antigravity",
+    "install:claude": "node cli/index.js --ai claude",
+    "install:cursor": "node cli/index.js --ai cursor",
+    "install:all": "node cli/index.js --ai all"
+  },
+  "keywords": [
+    "ai-agent",
+    "ui-ux-pro-max",
+    "landing-page",
+    "gsap",
+    "motion",
+    "vietqr",
+    "sepay",
+    "multilingual",
+    "antigravity",
+    "claude-code",
+    "chatgpt"
+  ]
+}
