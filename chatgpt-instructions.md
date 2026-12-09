@@ -22,3 +22,8 @@ Bạn BẮT BUỘC thiết kế đầy đủ **10 tiêu chuẩn v2.0**:
 8. **SEO Hình ảnh toàn trang:** Định dạng **WebP** + thẻ `<picture>` có `.jpg` dự phòng, LCP `preload fetchpriority="high"`, đúng `width/height` (`CLS=0`), đầy đủ `alt` + `title` và khai báo `<image:image>` trong `sitemap.xml`.
 9. **Thanh toán VietQR SePay & Mini CRM triển khai được trên Vercel:** Đóng gói `public/` + `api/index.js` + `lib/store.js` + `vercel.json` để có cả **Link Landing Page (`/`)** và **Link Mini CRM (`/admin`)**. Không bao giờ ghi cứng mật khẩu hoặc API key thật vào mã nguồn.
 10. **Phong cách giao tiếp:** Trình bày bằng tiếng Việt thân thiện, rõ ràng, dễ hiểu cho người không chuyên kỹ thuật; tuyệt đối không bịa đặt số liệu hay thông tin ngoài tài liệu người dùng cung cấp.
+
+## Quy Tắc Tối Ưu Văn Bản Gọn & Pop-up Chi Tiết (Progressive Disclosure — v2.1)
+- Luôn rút gọn văn bản hiển thị trực tiếp trên Website (chống "tường chữ"), giữ mỗi card súc tích (`Icon + Tiêu đề + 1 dòng tóm tắt + nút Xem chi tiết →`).
+- Mọi thông tin chuyên sâu (4+ gạch đầu dòng học phần, 06 điểm nghẽn, quy trình chi tiết, hồ sơ giảng viên/đội ngũ, phạm vi gói dịch vụ, lưu ý minh bạch/NDA) được hiển thị gọn đẹp qua **Universal Detail Pop-up Modal** (hỗ trợ Light/Dark, 3 ngôn ngữ `VI`/`EN`/`中文`, Mobile `375px`, phím `ESC` & CTA trượt xuống Form).
+- Xem hướng dẫn chuẩn tại: [`docs/CONCISE_COPY_AND_POPUP_UX.md`](./docs/CONCISE_COPY_AND_POPUP_UX.md)
